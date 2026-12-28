@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- EDIT: page title and description (shows in browser tab and Google results) -->
+  <title>Khylee Hollins-Greene | Mechanical Engineering Portfolio</title>
+  <meta name="description" content="Portfolio of Khylee Hollins-Greene, a mechanical engineering student at the University of Pittsburgh: rover builds, a statics bridge, laser-folding research, and leadership work.">
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400..600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- ============================ HEADER / NAV ============================ -->
+<header class="site-header">
+  <div class="wrap">
+    <!-- LOGO: the small KH mark is assets/logo-mark.png (see README, "Swap the logo") -->
+    <a class="brand" href="#top"><img src="assets/logo-mark.png" alt="" width="68" height="42"><span>Khylee Hollins-Greene</span></a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="#work">Engineering</a></li>
+        <li><a href="#research">Research</a></li>
+        <li><a href="#web">Website</a></li>
+        <li><a href="#people">Leadership and planning</a></li>
+        <li><a href="#design">Design work</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ================================ HERO ================================ -->
+<section class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <!-- EDIT: your headline -->
+      <h1>I design parts, print them, break them, and make them better.</h1>
+      <!-- EDIT: your intro -->
+      <p class="lede">I'm Khylee, a junior studying Mechanical Engineering at the University of Pittsburgh, with a minor in Electrical Engineering and a certificate in Innovation, Product Design &amp; Entrepreneurship. I'm looking for hardware and prototyping internships.</p>
+      <div class="actions">
+        <a class="btn primary" href="#work">See the projects</a>
+        <a class="btn" href="assets/Khylee_Hollins-Greene_Resume.pdf">Download resume (PDF)</a>
+        <a class="btn" href="https://www.linkedin.com/in/khylee-hollins/" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+    <figure class="hero-figure">
+      <img src="assets/img/hero-print-iterations.jpg" alt="A wooden bench with several 3D-printed rover wheels and tires in black and green, from heavier early versions to lighter later ones." width="1500" height="1125" fetchpriority="high">
+      <figcaption>Wheel and tire prints from our solar rover. Each version cut weight and surface area.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- title block: quick facts. EDIT any value. -->
+<section class="facts" aria-label="Quick facts">
+  <div class="wrap">
+    <dl class="titleblock">
+      <div><dt>Studying</dt><dd>B.S. Mechanical Engineering, Pitt, May 2028</dd></div>
+      <div><dt>Working at</dt><dd>Pitt Makerspace, since Jan 2025</dd></div>
+      <div><dt>Research</dt><dd>Laser folding of plastic, MEMS FIRE</dd></div>
+      <div><dt>Tools</dt><dd>SolidWorks, MATLAB, FDM printing, laser cutting</dd></div>
+      <div><dt>Email</dt><dd><a href="mailto:khh24@pitt.edu">khh24@pitt.edu</a></dd></div>
+    </dl>
+  </div>
+</section>
+
+<!-- ============================ ENGINEERING ============================ -->
+<section class="section" id="work">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Engineering projects</h2>
+      <p>Three team projects from my first fall in the Mechanical Engineering major. I've included what went wrong, because that's where most of the learning happened.</p>
+    </div>
+
+    <!-- ---------------- PROJECT 1: ROVER ---------------- -->
+    <article class="sheet" id="rover">
+      <div class="sheet-head">
+        <h3>Solar-powered rover, rebuilt after it wouldn't move</h3>
+        <dl class="titleblock">
+          <div><dt>Team</dt><dd>5 students</dd></div>
+          <div><dt>Term</dt><dd>Fall 2025</dd></div>
+          <div><dt>My part</dt><dd>Concept sketches, flywheel redesign, design logbook</dd></div>
+          <div><dt>Tools</dt><dd>SolidWorks, FDM printing (PLA and TPU), laser cutting</dd></div>
+        </dl>
+      </div>
+
+      <div class="story">
+        <div>
+          <h4>The brief</h4>
+          <p>Build a scale-model rover powered by a small solar panel. It had to fit in a 30 cm cube, use no more than 0.2 W, carry a 100 g metal payload, and drive over obstacles with no steering or outside input.</p>
+          <p>We ranked our goals with a pairwise comparison chart. Capturing light and carrying the load scored highest and speed scored lowest, so we chose stability over speed. Our first design was a six-wheel rover with rigid TPU tires.</p>
+          <h4>What I contributed</h4>
+          <ul>
+            <li>Concept sketches for lightweight wheels, a lower center of gravity, and a segmented body.</li>
+            <li>A reflective solar funnel. Design review showed it added weight for little extra power, so we dropped it.</li>
+            <li>Kept the team design logbook as Recorder: sketches, CAD, reviews, and test results.</li>
+          </ul>
+        </div>
+        <div class="figs two">
+          <figure style="grid-column: 1 / -1">
+            <button class="zoom r32" type="button"><img src="assets/img/rover-cad-assembly.jpg" alt="SolidWorks assembly of the rover: a flat frame with two openings, four legs, large wheels, and two flywheels." loading="lazy"></button>
+            <figcaption>The original CAD assembly in SolidWorks, before the changes below.</figcaption>
+          </figure>
+          <figure>
+            <button class="zoom r11" type="button"><img src="assets/img/rover-tpu-wheel-cad.jpg" alt="CAD of a six-spoke wheel with a ribbed outer tire." loading="lazy"></button>
+            <figcaption>First TPU wheel design.</figcaption>
+          </figure>
+          <figure>
+            <button class="zoom r11" type="button"><img src="assets/img/rover-leg-iterations.jpg" alt="Three green 3D-printed legs lying on a workbench, showing the first and second versions." loading="lazy"></button>
+            <figcaption>Printed leg versions, first and second.</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <div class="story flip">
+        <div class="figs">
+          <figure>
+            <button class="zoom r43" type="button"><img src="assets/img/rover-pretest-build.jpg" alt="The assembled rover on a table with a large green wheel in front, a white flywheel, and wooden dowels supporting the motor." loading="lazy"></button>
+            <figcaption>The rebuilt rover before testing, with the metal axle, wooden dowels, and new flywheel.</figcaption>
+          </figure>
+        </div>
+        <div>
+          <h4>It spun, but it didn't move</h4>
+          <p>When we assembled it, the wheels turned fast in the air, but on the floor the rover barely moved. We worked out two causes: it was too heavy, and the rigid TPU tires added too much resistance for our small motor.</p>
+          <h4>What we changed</h4>
+          <ul>
+            <li>Removed the TPU tires.</li>
+            <li>Dropped the middle wheel and its legs, which added weight without helping stability or drive.</li>
+            <li>Replaced a three-piece PLA axle with a single metal axle, which fixed alignment.</li>
+            <li>Added a rubber band for balance and traction. It also worked as light suspension.</li>
+            <li>Added laser-cut wood and dowels to mount the solar panel and support the motor.</li>
+          </ul>
+          <h4>What we'd do differently</h4>
+          <p>Plan for less weight than you think you can have, then add. Make wheels narrower and larger in diameter. Put tight-fitting washers on every rotating part to stop drifting.</p>
+        </div>
+      </div>
+
+      <div class="story">
+        <div>
+          <h4>The flywheel I redesigned</h4>
+          <div class="callout">
+            <p>Over a break, while my teammates were away, I took over the engineering. I redesigned and reprinted the motor flywheel. The groove was V-shaped and held the rubber band poorly, so I made it smooth and wider.</p>
+          </div>
+          <!-- CHECK: confirm these two images show your revised flywheel (see README) -->
+        </div>
+        <div class="figs two">
+          <figure>
+            <button class="zoom r43" type="button"><img src="assets/img/rover-flywheel-cad.jpg" alt="CAD of a flat flywheel with a rounded groove around its edge." loading="lazy"></button>
+            <figcaption>Revised flywheel, CAD.</figcaption>
+          </figure>
+          <figure>
+            <button class="zoom r43" type="button"><img src="assets/img/rover-motor-attachment-cad.jpg" alt="CAD of a small V-shaped pulley that attaches to the motor shaft." loading="lazy"></button>
+            <figcaption>Motor attachment, CAD.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </article>
+
+    <!-- ---------------- PROJECT 2: SELF-STOPPING ROVER ---------------- -->
+    <article class="sheet" id="rover-2">
+      <div class="sheet-head">
+        <h3>A rover that starts when pushed and stops itself</h3>
+        <dl class="titleblock">
+          <div><dt>Team</dt><dd>5 students</dd></div>
+          <div><dt>Term</dt><dd>Fall 2025</dd></div>
+          <div><dt>My part</dt><dd>Concept sketch, design logbook</dd></div>
+          <div><dt>Tools</dt><dd>SolidWorks, FDM printing, simple circuit design</dd></div>
+        </dl>
+      </div>
+      <div class="story">
+        <div>
+          <h4>The task</h4>
+          <p>Same team, new rules. The rover had to be started by the rover ahead of it, drive straight with little bouncing, pull down a ring target with an attached tool, and then stop on its own.</p>
+          <h4>How it stops itself</h4>
+          <p>A string spools onto a flywheel as the rover drives. When enough string has wound on, it pulls a switch and opens the motor circuit. Our first string length was wrong, so we recalculated it.</p>
+          <h4>Design review</h4>
+          <p>The reviewer said we were on the right track and told us to narrow our ring-grabbing spike to a single point, because grabbing two rings only counts as the larger one. We hadn't known that.</p>
+          <h4>Result</h4>
+          <p>It drove the full distance and stopped on its own. It grabbed only part of the ring target. Next time I'd make the hook a single, focused point from the start.</p>
+        </div>
+        <div class="figs two">
+          <figure>
+            <button class="zoom r34" type="button"><img src="assets/img/rover2-finished.jpg" alt="The finished rover held in a hand: a blue frame, black legs, wooden dowel with string, and a green straw." loading="lazy"></button>
+            <figcaption>The finished rover.</figcaption>
+          </figure>
+          <figure>
+            <button class="zoom r34 contain" type="button"><img src="assets/img/rover2-concept-sketch.jpg" alt="Pencil and blue-ink sketch of a rover with a lowered center of mass and rods that flip a switch." loading="lazy"></button>
+            <figcaption>My early concept sketch.</figcaption>
+          </figure>
+          <figure>
+            <button class="zoom r43 contain" type="button"><img src="assets/img/rover2-frame-cad.jpg" alt="SolidWorks model of the rover frame with legs, wheels, and two grooved flywheels." loading="lazy"></button>
+            <figcaption>Frame and wheels in SolidWorks.</figcaption>
+          </figure>
+          <figure>
+            <button class="zoom r43 contain" type="button"><img src="assets/img/rover2-circuit.jpg" alt="Hand-drawn diagram of a battery, switch, and motor, with a string that pulls the switch off." loading="lazy"></button>
+            <figcaption>Team circuit diagram for starting and stopping.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </article>
+
+    <!-- ---------------- PROJECT 3: BRIDGE ---------------- -->
+    <article class="sheet" id="bridge">
+      <div class="sheet-head">
+        <h3>A 244 g poplar truss bridge that held 459.8 lbf</h3>
+        <dl class="titleblock">
+          <div><dt>Team</dt><dd>4 students</dd></div>
+          <div><dt>Term</dt><dd>Fall 2025</dd></div>
+          <div><dt>My role</dt><dd>Project Manager</dd></div>
+          <div><dt>Tools</dt><dd>MATLAB, SolidWorks, LaTeX</dd></div>
+        </dl>
+      </div>
+      <div class="story">
+        <div>
+          <dl class="readout">
+            <div><dt>Load held</dt><dd>459.8 lbf</dd></div>
+            <div><dt>Target</dt><dd>400 lbf</dd></div>
+            <div><dt>Rank</dt><dd>22 of 54</dd></div>
+          </dl>
+          <h4>The challenge</h4>
+          <p>Build a bridge from 3/8 in poplar that holds at least 400 lbf and scores well on a performance index, which rewards load held per unit of weight and cost. Ours scored 89.6, against a minimum of 50.</p>
+          <h4>The design</h4>
+          <p>Two modified K-truss attempts failed at the main beam and at a pin. We switched to a modified King truss because it needs the fewest pins, added two pins inset from the ends to move load off the center, and placed the cross beams above the main beam. The team solved member forces with the method of joints in MATLAB and checked the geometry in SolidWorks.</p>
+          <h4>What went wrong</h4>
+          <p>Our analysis predicted about 600 lbf. On test day the bridge was too tall for the test apparatus, so we trimmed the cross beams to about half their height at the last minute. That cut their cross-section, raised the shear stress, and the bridge failed in the cross beams at 459.8 lbf. The lesson in our report: measure the test fixture before you build.</p>
+          <h4>My role</h4>
+          <p>As Project Manager I kept the schedule in a Gantt chart, ordered materials through the Makerspace, tracked deadlines, and oversaw the technical report.</p>
+        </div>
+        <div class="figs">
+          <figure>
+            <button class="zoom r21" type="button"><img src="assets/img/bridge-side.jpg" alt="Side view of the finished wooden truss bridge lying on a gray floor." loading="lazy"></button>
+            <figcaption>The finished bridge, side view.</figcaption>
+          </figure>
+          <figure>
+            <button class="zoom r21" type="button"><img src="assets/img/bridge-top.jpg" alt="Top view of the wooden truss bridge showing both trusses and the cross beams." loading="lazy"></button>
+            <figcaption>Top view.</figcaption>
+          </figure>
+          <figure>
+            <button class="zoom contain" type="button"><img src="assets/img/bridge-matlab.jpg" alt="MATLAB plot of the truss with tension members in blue, compression members in red, and reaction forces labeled." loading="lazy"></button>
+            <figcaption>MATLAB check of member forces: blue is tension, red is compression.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ============================== RESEARCH ============================== -->
+<section class="section" id="research" style="background: var(--paper-2);">
+  <div class="wrap">
+    <article class="sheet" style="margin-bottom:0;">
+      <div class="sheet-head">
+        <h3>Folding plastic with a green laser</h3>
+        <!-- EDIT: update the end date if the research is still going -->
+        <dl class="titleblock">
+          <div><dt>Program</dt><dd>MEMS FIRE, University of Pittsburgh</dd></div>
+          <div><dt>Role</dt><dd>Undergraduate researcher</dd></div>
+          <div><dt>Dates</dt><dd>May 2026 to Nov 2026</dd></div>
+          <div><dt>Equipment</dt><dd>Pulsed 532 nm laser, Keyence digital microscope</dd></div>
+        </dl>
+      </div>
+      <div class="story">
+        <div>
+          <h4>The idea</h4>
+          <p>Pre-strained polystyrene sheets shrink when heated. Heat a line on a sheet with a laser and it folds along that line, so a flat sheet can turn itself into a 3D shape. Most setups use a CO<sub>2</sub> or near-infrared laser. I tested a pulsed green laser.</p>
+          <h4>What I found</h4>
+          <p>The green laser folded the sheets as well as the other two, at much lower power, and gave better control of the fold angle. I presented the results at the MEMS FIRE symposium on July 31, 2026.</p>
+          <h4>What I'm doing now</h4>
+          <p>The summer program ended in August, but I kept going into the fall. I'm using a Keyence digital microscope, up to 7000x, to measure fold surface quality and find defects.</p>
+        </div>
+        <div>
+          <h4>Power needed for a comparable fold</h4>
+          <ul class="bars" aria-label="Laser power comparison">
+            <li class="hero-bar"><span>Green, 532 nm</span><span class="track"><span class="fill" style="display:block;--w:18.4%"></span></span><b>2.55 W</b></li>
+            <li><span>Near-infrared</span><span class="track"><span class="fill" style="display:block;--w:66.3%"></span></span><b>9.17 W</b></li>
+            <li><span>CO<sub>2</sub></span><span class="track"><span class="fill" style="display:block;--w:100%"></span></span><b>13.83 W</b></li>
+          </ul>
+          <h4>Laser spot size, drawn to scale</h4>
+          <div class="spots">
+            <div class="g"><span style="--d:12px"></span>Green<br>20 &micro;m</div>
+            <div><span style="--d:23px"></span>Near-infrared<br>38 &micro;m</div>
+            <div><span style="--d:75px"></span>CO<sub>2</sub><br>125 &micro;m</div>
+          </div>
+          <!-- ADD: microscope photos of your folds here (see README, "Add microscope photos").
+               Paste a block like this one, then delete the comment markers around it:
+          <div class="figs two">
+            <figure>
+              <button class="zoom r43" type="button"><img src="assets/img/microscope-fold-1.jpg" alt="Describe the microscope image here." loading="lazy"></button>
+              <figcaption>Your caption here.</figcaption>
+            </figure>
+          </div>
+          -->
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ======================= MAKERSPACE / TEACHING ======================= -->
+<section class="section" id="makerspace">
+  <div class="wrap">
+    <div class="story">
+      <div>
+        <h2>Teaching people to use the machines</h2>
+        <p>I've worked at the Pitt Makerspace since January 2025. On a normal week I help more than 50 students with 3D printers, laser cutters, and CNC routers.</p>
+      </div>
+      <div>
+        <ul>
+          <li>I teach first-time users to laser cut and 3D print. These tools are easier than they look, and most people just need someone to walk through the first one with them.</li>
+          <li>I troubleshoot failed prints and cuts and advise on design for manufacturability.</li>
+          <li>I help write workshop and training materials.</li>
+          <li>I grew attendance from non-engineering students at makerspace events through targeted outreach.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ WEBSITE I BUILT ============================ -->
+<section class="section" id="web" style="background: var(--paper-2);">
+  <div class="wrap">
+    <article class="sheet" style="margin-bottom:0;">
+      <div class="sheet-head">
+        <h3>The Pitt NSBE chapter website</h3>
+        <dl class="titleblock">
+          <div><dt>Live site</dt><dd><a href="https://pittnsbe.org" rel="noopener">pittnsbe.org</a></dd></div>
+          <div><dt>My part</dt><dd>Designed and built the site and its logo</dd></div>
+          <div><dt>Hosting</dt><dd>GitHub</dd></div>
+          <div><dt>Audience</dt><dd>Members, new students, and sponsors</dd></div>
+        </dl>
+      </div>
+      <div class="story">
+        <div>
+          <h4>What it is</h4>
+          <p>I designed and built the website for the Pitt chapter of the National Society of Black Engineers, along with the chapter logo, and I host it on GitHub. It gives members one place to find events and announcements, and gives companies a page to see sponsorship options.</p>
+          <!-- EDIT: add one or two sentences in your own words about how you built it
+               (for example: plain HTML and CSS, what you taught yourself, what you would improve). -->
+          <h4>What's on it</h4>
+          <ul>
+            <li>A home page with the chapter mission, a member of the month, announcements, and a calendar of upcoming and past events.</li>
+            <li>About and Membership pages.</li>
+            <li>Four program pages: AEX Chair, Mentor-Mentee, Freshman Reps, and Volunteering and PCI.</li>
+            <li>A sponsorship page for corporate packages.</li>
+            <li>A newsletter section with monthly PDF issues and an archive.</li>
+            <li>A merch page, a contact form, and links to the chapter's social accounts.</li>
+          </ul>
+        </div>
+        <div>
+          <div class="callout">
+            <p><strong>See it live.</strong> The site is public and the content changes each semester, so the best way to see it is to visit.</p>
+            <div class="actions" style="margin-top:14px;">
+              <a class="btn primary" href="https://pittnsbe.org" rel="noopener">Visit pittnsbe.org</a>
+            </div>
+          </div>
+          <!-- ADD A SCREENSHOT (optional): save a screenshot of the site in assets/img/ as pittnsbe-home.jpg,
+               then paste this block here (remove the comment markers around it):
+          <figure>
+            <button class="zoom r43" type="button"><img src="assets/img/pittnsbe-home.jpg" alt="Home page of the Pitt NSBE website." loading="lazy"></button>
+            <figcaption>The home page of pittnsbe.org.</figcaption>
+          </figure>
+          -->
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ======================== LEADERSHIP / PLANNING ======================== -->
+<section class="section dark" id="people">
+  <div class="wrap people-layout">
+    <div class="people-intro">
+      <h2>Leadership and planning</h2>
+      <p>Getting things built takes people who plan, schedule, and talk to each other. This is the part of my work that's easy to miss on a resume, so here it is in full.</p>
+      <p>It covers event planning, running communications, helping decide how a chapter spends its funding, and keeping a 24-person board working together. It also includes the customer-facing jobs I had before college.</p>
+      <ul class="tags" aria-label="Skills shown here">
+        <li>Event planning</li>
+        <li>Scheduling</li>
+        <li>Written communication</li>
+        <li>Mentoring</li>
+        <li>Social media</li>
+        <li>Customer service</li>
+      </ul>
+    </div>
+
+    <!-- Timeline: newest first. Copy one <li> block to add an entry. -->
+    <ol class="timeline">
+      <li>
+        <p class="when">Aug 2026 to present</p>
+        <h3>Undergraduate Fellow</h3>
+        <p class="org">Pitt EXCEL, Swanson School of Engineering</p>
+        <ul>
+          <li>Help plan program events and handle administrative work for a program that supports first-year engineering students.</li>
+          <li>Run the program's social media to promote events and keep students engaged.</li>
+          <li>Mentor first-year students on scheduling and CAD, using my own rover and bridge projects as examples. This is the community and development side of the program.</li>
+        </ul>
+      </li>
+      <li>
+        <p class="when">Apr 2026 to present</p>
+        <h3>Secretary</h3>
+        <p class="org">National Society of Black Engineers, Pitt chapter</p>
+        <ul>
+          <li>Serve on a 24-member executive board. I lead a zone and guide two members on newsletters, posts, and announcements to the general body.</li>
+          <li>Help decide national and regional conference funding.</li>
+          <li>Help resolve miscommunication between board members who have strong, different opinions.</li>
+          <li>Plan chapter events, including the annual SHPE x NSBE cookout, which brings in 60+ people.</li>
+          <li>Tutor about 15 middle school students in math each week.</li>
+          <li>Designed and built the chapter website, pittnsbe.org, and its logo.</li>
+          <li>Before this I was Publications Chair (Apr 2025 to Apr 2026), designing newsletters, flyers, and digital media.</li>
+        </ul>
+      </li>
+      <li>
+        <p class="when">Aug 2025 to present</p>
+        <h3>Barista</h3>
+        <p class="org">Saxbys, Pittsburgh</p>
+        <ul>
+          <li>Serve guests in a fast-paced café, handling custom orders, questions, and payments accurately during rushes.</li>
+          <li>Resolve order problems quickly and follow opening and closing checklists and food safety standards.</li>
+        </ul>
+      </li>
+      <li>
+        <p class="when">Apr 2025 to Apr 2026</p>
+        <h3>Social Media Manager</h3>
+        <p class="org">Society of Hispanic Professional Engineers, Pitt chapter</p>
+        <ul>
+          <li>Helped plan chapter events and volunteered at community events.</li>
+          <li>Built content calendars to grow engagement on chapter social media.</li>
+        </ul>
+      </li>
+      <li>
+        <p class="when">Jul to Aug 2025</p>
+        <h3>Mentor</h3>
+        <p class="org">Summer Engineering Academy, University of Pittsburgh</p>
+        <ul>
+          <li>Mentored 14 incoming first-year engineering students and tutored calculus, physics, and chemistry before classes began.</li>
+          <li>Organized networking panels that connected students with faculty, upperclassmen, and industry professionals.</li>
+        </ul>
+      </li>
+      <li>
+        <p class="when">Feb to Jun 2024</p>
+        <h3>Patient Care Coordinator</h3>
+        <p class="org">Elliot Physical Therapy, Needham, MA</p>
+        <ul>
+          <li>Managed daily schedules across several physical therapists and rescheduled cancellations so patients stayed on their plans of care.</li>
+          <li>Worked with the authorization coordinator, clinical manager, and office manager to confirm insurance and meet attendance goals.</li>
+          <li>Collected payments at check-in and reconciled daily balances and deposit logs.</li>
+        </ul>
+      </li>
+      <li>
+        <p class="when">Oct 2021 to Jan 2024</p>
+        <h3>Enchanted Village Guest Services</h3>
+        <p class="org">Jordan's Furniture, Avon, MA</p>
+        <ul>
+          <li>Welcomed and directed hundreds of guests a day, managing crowd flow through a busy holiday attraction.</li>
+          <li>Ran rides and concessions safely, including accurate card and cashless payments, and kept the space clean and ready.</li>
+        </ul>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============================ DESIGN WORK ============================ -->
+<section class="section" id="design">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Design work for student groups</h2>
+      <p>I make flyers, newsletters, and social posts for NSBE and SHPE in Adobe Illustrator and Creative Cloud, and I laid out a magazine spread for a campus magazine.</p>
+    </div>
+    <div class="gallery">
+      <figure>
+        <button class="zoom r45 contain" type="button"><img src="assets/img/design-cookout-flyer.jpg" alt="Retro flyer for the SHPE and NSBE cookout with a charcoal grill illustration, the date, place, and a $5 early bird price." loading="lazy"></button>
+        <figcaption>Flyer for the SHPE x NSBE cookout.</figcaption>
+      </figure>
+      <figure>
+        <button class="zoom r45 contain" type="button"><img src="assets/img/design-welcome-back-calendar.jpg" alt="Welcome back calendar for August and September 2025 with NSBE events marked in green." loading="lazy"></button>
+        <figcaption>NSBE welcome-back calendar.</figcaption>
+      </figure>
+      <figure>
+        <button class="zoom contain" type="button"><img src="assets/img/design-magazine-spread.jpg" alt="Two-page magazine spread in maroon and pink with a large headline and photo collage." loading="lazy"></button>
+        <figcaption>Magazine spread layout. The article is by Sophie Yohannan; I did the design.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ================================ ABOUT ================================ -->
+<section class="section" id="about" style="background: var(--paper-2);">
+  <div class="wrap about">
+    <div>
+      <h2>About me</h2>
+      <!-- EDIT: write this in your own voice -->
+      <p>I learn by building. I model a part, print it, see where it breaks, and change it. I also like making the machines and the process easier for other people, which is why I teach at the Makerspace and mentor first-year engineers.</p>
+      <p>I'm a junior at the University of Pittsburgh in the Swanson School of Engineering, graduating in May 2028. I'm looking for summer internships in hardware, prototyping, and product design engineering.</p>
+      <img class="about-logo" src="assets/logo.png" alt="My logo: the letters K and H in blush pink and tan on olive paper cutouts, above the name Khylee Hollins-Greene." width="432" height="438" loading="lazy">
+    </div>
+    <dl class="skills">
+      <div><dt>Design</dt><dd>SolidWorks (parts, assemblies, drawings); Fusion 360 and Onshape (working familiarity)</dd></div>
+      <div><dt>Build</dt><dd>FDM 3D printing, laser cutting, CNC router, soldering</dd></div>
+      <div><dt>Analyze</dt><dd>MATLAB, ANSYS (post-processing), C, LaTeX</dd></div>
+      <div><dt>Create</dt><dd>Adobe Illustrator and Creative Cloud</dd></div>
+      <div><dt>Work with people</dt><dd>Zoom, Microsoft Teams, Google Workspace, Microsoft Office</dd></div>
+    </dl>
+  </div>
+</section>
+
+<!-- =============================== CONTACT =============================== -->
+<section class="section contact" id="contact">
+  <div class="wrap">
+    <h2>Let's talk about your next prototype.</h2>
+    <p>I'm applying for summer 2027 internships in mechanical design, hardware, and prototyping. The fastest way to reach me is email.</p>
+    <div class="actions">
+      <a class="btn primary" href="mailto:khh24@pitt.edu">Email me</a>
+      <a class="btn" href="https://www.linkedin.com/in/khylee-hollins/" rel="noopener">LinkedIn</a>
+      <a class="btn" href="assets/Khylee_Hollins-Greene_Resume.pdf">Download resume (PDF)</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">&copy; <span id="year">2026</span> Khylee Hollins-Greene</div>
+</footer>
+
+<!-- lightbox for enlarged photos -->
+<dialog id="lightbox" aria-label="Enlarged image">
+  <button type="button" id="lb-close">Close</button>
+  <img id="lb-img" src="" alt="">
+  <p id="lb-cap"></p>
+</dialog>
+
+<script src="js/main.js"></script>
+</body>
+</html>
