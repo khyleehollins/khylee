@@ -22,7 +22,8 @@
     <a class="brand" href="#top"><img src="logo-mark.png" alt="" width="68" height="42"><span>Khylee Hollins-Greene</span></a>
     <nav aria-label="Main">
       <ul>
-        <li><a href="#work">Engineering</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
         <li><a href="#research">Research</a></li>
         <li><a href="#web">Website</a></li>
         <li><a href="#people">Leadership and planning</a></li>
@@ -45,7 +46,7 @@
       <!-- EDIT: your intro -->
       <p class="lede">I'm Khylee, a junior studying Mechanical Engineering at the University of Pittsburgh, with a minor in Electrical Engineering and a certificate in Innovation, Product Design &amp; Entrepreneurship. I'm looking for hardware and prototyping internships.</p>
       <div class="actions">
-        <a class="btn primary" href="#work">See the projects</a>
+        <a class="btn primary" href="#projects">See the projects</a>
         <a class="btn" href="Khylee_Hollins-Greene_Resume.pdf">Download resume (PDF)</a>
         <a class="btn" href="https://www.linkedin.com/in/khylee-hollins/" rel="noopener">LinkedIn</a>
       </div>
@@ -70,36 +71,121 @@
   </div>
 </section>
 
-<!-- ============================ ENGINEERING ============================ -->
+<!-- ============================ PROJECTS AT A GLANCE ============================ -->
+<section class="section" id="projects">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Projects at a glance</h2>
+      <p>Six projects, each with a full write-up below. Every card says what the project was, what I did, and which skills it used. Click a title to jump to the details.</p>
+    </div>
+    <div class="proj-grid">
+      <article class="card">
+        <h3><a href="#rover-1">Solar-powered rover</a></h3>
+        <p>A team of five built a small rover that runs on a solar panel. Our first version wouldn't move, so we diagnosed why and rebuilt it.</p>
+        <p class="mine"><strong>What I did:</strong> soldering, concept sketches, design logbook.</p>
+        <ul class="chips" aria-label="Skills used"><li>SolidWorks</li><li>3D printing</li><li>Soldering</li><li>Laser cutting</li></ul>
+      </article>
+      <article class="card">
+        <h3><a href="#rover-2">Self-stopping rover</a></h3>
+        <p>The same team built a rover that starts when pushed, drives straight, grabs a ring, and stops itself.</p>
+        <p class="mine"><strong>What I did:</strong> redesigned the motor flywheel over break, soldering, concept sketch.</p>
+        <ul class="chips" aria-label="Skills used"><li>CAD redesign</li><li>3D printing</li><li>Soldering</li><li>Circuits</li></ul>
+      </article>
+      <article class="card">
+        <h3><a href="#bridge">Wooden truss bridge</a></h3>
+        <p>A 244 g poplar bridge that held 459.8 lbf, against a 400 lbf requirement.</p>
+        <p class="mine"><strong>What I did:</strong> Project Manager, and the woodworking, including the rabbet joints.</p>
+        <ul class="chips" aria-label="Skills used"><li>Woodworking</li><li>Project management</li><li>MATLAB</li><li>SolidWorks</li></ul>
+      </article>
+      <article class="card">
+        <h3><a href="#pullup">Pull-up bar failure analysis</a></h3>
+        <p>Will a wall-mounted pull-up bar hold a 100 kg person once, and will it survive being used over and over? I found it holds once but fails from fatigue, then redesigned it.</p>
+        <p class="mine"><strong>What I did:</strong> the whole analysis, as an individual final project.</p>
+        <ul class="chips" aria-label="Skills used"><li>Stress analysis</li><li>Fatigue</li><li>Mohr's circle</li><li>Redesign</li></ul>
+      </article>
+      <article class="card">
+        <h3><a href="#fluids">Fluid flow between cylinders</a></h3>
+        <p>I worked out the exact velocity of fluid flowing around and along a rod inside a pipe, then compared my answers with a computer simulation.</p>
+        <p class="mine"><strong>What I did:</strong> the derivations and the MATLAB comparison plots.</p>
+        <ul class="chips" aria-label="Skills used"><li>Fluid mechanics</li><li>MATLAB</li><li>ANSYS results</li></ul>
+      </article>
+      <article class="card">
+        <h3><a href="#research">Folding plastic with a laser</a></h3>
+        <p>Undergraduate research: a green laser folded plastic sheets into 3D shapes using about five times less power than a CO<sub>2</sub> laser.</p>
+        <p class="mine"><strong>What I did:</strong> ran the experiments, presented at a symposium, kept going into the fall.</p>
+        <ul class="chips" aria-label="Skills used"><li>Lab research</li><li>Microscopy</li><li>Data analysis</li></ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ SKILLS IN PRACTICE ============================ -->
+<section class="section" id="skills" style="background: var(--paper-2);">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Skills, and where I used them</h2>
+      <p>A list of tools tells you little. This table says what I did with each skill and in which project.</p>
+    </div>
+    <table class="skilltable">
+      <caption class="visually-hidden">Skills, what I did with each, and where</caption>
+      <thead><tr><th scope="col">Skill</th><th scope="col">What I did with it</th><th scope="col">Where</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">CAD (SolidWorks)</th><td>Modeled rover parts, including the motor flywheel system I redesigned. Our bridge team modeled the bridge geometry in SolidWorks to size the members and plan assembly.</td><td>Both rovers, bridge</td></tr>
+        <tr><th scope="row">3D printing</th><td>Printed and iterated wheels, tires, legs, and flywheels in PLA and flexible TPU, reducing weight each round. Teach others to use the printers at the Makerspace.</td><td>Both rovers, Makerspace</td></tr>
+        <tr><th scope="row">Soldering</th><td>Soldered the rovers' electrical connections. I was the only one on the team who knew how to solder correctly.</td><td>Both rovers</td></tr>
+        <tr><th scope="row">Woodworking and joinery</th><td>Cut rabbet joints (half-lap notches that remove half the thickness of a piece) so bridge members overlap flush and bolt together at the joint.</td><td>Bridge</td></tr>
+        <tr><th scope="row">Laser cutting</th><td>Laser-cut wood parts for the rover's solar panel mount. Teach first-time users at the Makerspace.</td><td>Rover 1, Makerspace</td></tr>
+        <tr><th scope="row">Structural and stress analysis</th><td>Truss forces with the method of joints, normal, shear, and bearing stress, stress concentration, Mohr's circle, safety factors, and static and fatigue failure theories.</td><td>Bridge, pull-up bar</td></tr>
+        <tr><th scope="row">Fluid mechanics</th><td>Simplified the Navier-Stokes equations in cylindrical coordinates, solved for velocity profiles, and computed wall shear stress.</td><td>Fluid flow project</td></tr>
+        <tr><th scope="row">MATLAB</th><td>Solved truss forces, and wrote a script that plots hand-derived solutions against ANSYS simulation results.</td><td>Bridge, fluid flow project</td></tr>
+        <tr><th scope="row">Testing and troubleshooting</th><td>Worked out why the first rover would not move, tested fixes, load-tested the bridge, and read failure results back against predictions.</td><td>Rovers, bridge</td></tr>
+        <tr><th scope="row">Research and measurement</th><td>Compared three laser types for folding plastic, and measured fold quality with a digital microscope at up to 7000x.</td><td>MEMS FIRE</td></tr>
+        <tr><th scope="row">Project management and documentation</th><td>Kept a Gantt chart schedule, ordered materials, and tracked deadlines. Kept the team design logbook. Wrote technical reports in LaTeX.</td><td>Bridge, rovers</td></tr>
+        <tr><th scope="row">Teaching and mentoring</th><td>Train Makerspace users on safe tool use, mentor first-year engineers, and tutor middle school math.</td><td>Makerspace, Pitt EXCEL, NSBE</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- ============================ ENGINEERING CASE STUDIES ============================ -->
 <section class="section" id="work">
   <div class="wrap">
     <div class="section-head">
-      <h2>Engineering projects</h2>
-      <p>Three team projects from my first fall in the Mechanical Engineering major. I've included what went wrong, because that's where most of the learning happened.</p>
+      <h2>Project case studies</h2>
+      <p>Each one follows the same order: what the project was, what I did, how it went, and what I learned. I've included what went wrong, because that's where most of the learning happened.</p>
     </div>
 
-    <!-- ---------------- PROJECT 1: ROVER ---------------- -->
-    <article class="sheet" id="rover">
+    <!-- ---------------- ROVER 1 ---------------- -->
+    <article class="sheet" id="rover-1">
       <div class="sheet-head">
         <h3>Solar-powered rover, rebuilt after it wouldn't move</h3>
         <dl class="titleblock">
           <div><dt>Team</dt><dd>5 students</dd></div>
           <div><dt>Term</dt><dd>Fall 2025</dd></div>
-          <div><dt>My part</dt><dd>Concept sketches, flywheel redesign, design logbook</dd></div>
-          <div><dt>Tools</dt><dd>SolidWorks, FDM printing (PLA and TPU), laser cutting</dd></div>
+          <div><dt>My part</dt><dd>Soldering, concept sketches, design logbook</dd></div>
+          <div><dt>Tools</dt><dd>SolidWorks, FDM printing (PLA and TPU), laser cutting, soldering</dd></div>
         </dl>
       </div>
+
+      <p class="summary">Our team built a small rover powered only by a solar panel. It had to carry a metal weight and get over obstacles on almost no power. The first version spun its wheels and went nowhere, so most of the project was figuring out why and rebuilding it.</p>
 
       <div class="story">
         <div>
           <h4>The brief</h4>
-          <p>Build a scale-model rover powered by a small solar panel. It had to fit in a 30 cm cube, use no more than 0.2 W, carry a 100 g metal payload, and drive over obstacles with no steering or outside input.</p>
-          <p>We ranked our goals with a pairwise comparison chart. Capturing light and carrying the load scored highest and speed scored lowest, so we chose stability over speed. Our first design was a six-wheel rover with rigid TPU tires.</p>
-          <h4>What I contributed</h4>
           <ul>
-            <li>Concept sketches for lightweight wheels, a lower center of gravity, and a segmented body.</li>
-            <li>A reflective solar funnel. Design review showed it added weight for little extra power, so we dropped it.</li>
-            <li>Kept the team design logbook as Recorder: sketches, CAD, reviews, and test results.</li>
+            <li>Fit inside a 30 cm cube.</li>
+            <li>Use no more than 0.2 W of power.</li>
+            <li>Carry a 100 g metal payload.</li>
+            <li>Drive over obstacles with no steering or outside help.</li>
+          </ul>
+          <p>We ranked our goals with a pairwise comparison chart. Capturing light and carrying the load scored highest, and speed scored lowest, so we chose stability over speed. Our first design was a six-wheel rover with rigid TPU tires (TPU is a flexible 3D-printing plastic).</p>
+          <h4>What I did</h4>
+          <ul>
+            <li><strong>Soldering.</strong> I soldered the rover's electrical connections. I was the only person on the team who knew how to solder correctly, and the rover could not run without those joints.</li>
+            <li><strong>Concept sketches</strong> for lightweight wheels, a lower center of gravity, and a segmented body.</li>
+            <li><strong>A reflective solar funnel</strong> that I proposed. In design review we learned it added weight for little extra power, so we dropped it. Testing an idea and dropping it was the right call.</li>
+            <li><strong>Prototyping.</strong> Worked with the team through three revisions of the printed wheels, tires, and legs, cutting weight each time.</li>
+            <li><strong>Design logbook.</strong> Kept the team's record of sketches, CAD, design reviews, and test results as Recorder.</li>
           </ul>
         </div>
         <div class="figs two">
@@ -124,9 +210,13 @@
             <button class="zoom r43" type="button"><img src="rover-pretest-build.jpg" alt="The assembled rover on a table with a large green wheel in front, a white flywheel, and wooden dowels supporting the motor." loading="lazy"></button>
             <figcaption>The rebuilt rover before testing, with the metal axle, wooden dowels, and new flywheel.</figcaption>
           </figure>
+          <figure>
+            <button class="zoom r43" type="button"><img src="hero-print-iterations.jpg" alt="Printed wheels and tires in black and green, from heavier early versions to lighter later ones." loading="lazy"></button>
+            <figcaption>Wheel and tire prints. Each version cut weight and surface area.</figcaption>
+          </figure>
         </div>
         <div>
-          <h4>It spun, but it didn't move</h4>
+          <h4>How it went: it spun, but it didn't move</h4>
           <p>When we assembled it, the wheels turned fast in the air, but on the floor the rover barely moved. We worked out two causes: it was too heavy, and the rigid TPU tires added too much resistance for our small motor.</p>
           <h4>What we changed</h4>
           <ul>
@@ -134,55 +224,66 @@
             <li>Dropped the middle wheel and its legs, which added weight without helping stability or drive.</li>
             <li>Replaced a three-piece PLA axle with a single metal axle, which fixed alignment.</li>
             <li>Added a rubber band for balance and traction. It also worked as light suspension.</li>
+            <li>Reprinted the flywheel and motor attachment with a deeper profile and a larger fillet so the rubber band runs more smoothly.</li>
             <li>Added laser-cut wood and dowels to mount the solar panel and support the motor.</li>
           </ul>
-          <h4>What we'd do differently</h4>
-          <p>Plan for less weight than you think you can have, then add. Make wheels narrower and larger in diameter. Put tight-fitting washers on every rotating part to stop drifting.</p>
+          <h4>Result</h4>
+          <p>The rebuilt rover completed the course.</p>
+          <h4>What I learned</h4>
+          <ul>
+            <li>Plan for less weight than you think you can have, then add. Starting too heavy cost us the most.</li>
+            <li>Narrower wheels with a larger diameter would work better than wide, heavy ones.</li>
+            <li>Put tight-fitting washers on every rotating part so nothing drifts.</li>
+            <li>The rubber-band suspension was an accident that worked. Next time I'd design it on purpose.</li>
+          </ul>
         </div>
       </div>
-
-      <div class="story">
-        <div>
-          <h4>The flywheel I redesigned</h4>
-          <div class="callout">
-            <p>Over a break, while my teammates were away, I took over the engineering. I redesigned and reprinted the motor flywheel. The groove was V-shaped and held the rubber band poorly, so I made it smooth and wider.</p>
-          </div>
-          <!-- CHECK: confirm these two images show your revised flywheel (see README) -->
-        </div>
-        <div class="figs two">
-          <figure>
-            <button class="zoom r43" type="button"><img src="rover-flywheel-cad.jpg" alt="CAD of a flat flywheel with a rounded groove around its edge." loading="lazy"></button>
-            <figcaption>Revised flywheel, CAD.</figcaption>
-          </figure>
-          <figure>
-            <button class="zoom r43" type="button"><img src="rover-motor-attachment-cad.jpg" alt="CAD of a small V-shaped pulley that attaches to the motor shaft." loading="lazy"></button>
-            <figcaption>Motor attachment, CAD.</figcaption>
-          </figure>
-        </div>
+      <div class="figs two small">
+        <figure>
+          <button class="zoom r43 contain" type="button"><img src="rover-flywheel-cad.jpg" alt="CAD of a flat flywheel with a rounded groove around its edge." loading="lazy"></button>
+          <figcaption>Revised flywheel, CAD (from this rover's logbook).</figcaption>
+        </figure>
+        <figure>
+          <button class="zoom r43 contain" type="button"><img src="rover-motor-attachment-cad.jpg" alt="CAD of a small V-shaped pulley that attaches to the motor shaft." loading="lazy"></button>
+          <figcaption>Motor attachment, CAD (from this rover's logbook).</figcaption>
+        </figure>
       </div>
     </article>
 
-    <!-- ---------------- PROJECT 2: SELF-STOPPING ROVER ---------------- -->
+    <!-- ---------------- ROVER 2 ---------------- -->
     <article class="sheet" id="rover-2">
       <div class="sheet-head">
         <h3>A rover that starts when pushed and stops itself</h3>
         <dl class="titleblock">
           <div><dt>Team</dt><dd>5 students</dd></div>
           <div><dt>Term</dt><dd>Fall 2025</dd></div>
-          <div><dt>My part</dt><dd>Concept sketch, design logbook</dd></div>
-          <div><dt>Tools</dt><dd>SolidWorks, FDM printing, simple circuit design</dd></div>
+          <div><dt>My part</dt><dd>Flywheel redesign, soldering, concept sketch, design logbook</dd></div>
+          <div><dt>Tools</dt><dd>SolidWorks, FDM printing, soldering, simple circuit design</dd></div>
         </dl>
       </div>
+
+      <p class="summary">Same team, new rules. This rover had to be started by the rover ahead of it, drive straight, pull down a ring with an attached tool, and then shut itself off with no remote and no code. I took over the engineering for part of this project, and redesigned the part that drives the wheels.</p>
+
       <div class="story">
         <div>
+          <h4>What I did</h4>
+          <ul>
+            <li><strong>Redesigned the motor flywheel.</strong> The flywheel is the grooved wheel on the motor that carries the rubber band that drives the rover. Its groove was V-shaped and held the rubber band poorly, so I made it smooth and wider. I reprinted it and installed it. Our team's Nov 19 meeting notes assign this job to me, to increase torque.</li>
+            <li><strong>Took over the engineering over break.</strong> While my teammates were away, I redesigned and reprinted the flywheel myself so the project stayed on schedule.</li>
+            <li><strong>Soldering.</strong> I soldered the wiring for the rover's circuit. I was the only one on the team who knew how to solder correctly.</li>
+            <li><strong>Concept sketch</strong> for a lower center of mass, thin textured wheels, and rods that flip a switch.</li>
+            <li><strong>Design logbook.</strong> Kept the record of sketches, CAD, design reviews, and tests as Recorder.</li>
+          </ul>
           <h4>The task</h4>
-          <p>Same team, new rules. The rover had to be started by the rover ahead of it, drive straight with little bouncing, pull down a ring target with an attached tool, and then stop on its own.</p>
+          <p>Be started by a button on the rover ahead of us, move straight forward with little bouncing, pull down a ring target with a tool on the rover, then stop on its own with a built-in mechanism.</p>
           <h4>How it stops itself</h4>
           <p>A string spools onto a flywheel as the rover drives. When enough string has wound on, it pulls a switch and opens the motor circuit. Our first string length was wrong, so we recalculated it.</p>
           <h4>Design review</h4>
           <p>The reviewer said we were on the right track and told us to narrow our ring-grabbing spike to a single point, because grabbing two rings only counts as the larger one. We hadn't known that.</p>
           <h4>Result</h4>
           <p>It drove the full distance and stopped on its own. It grabbed only part of the ring target. Next time I'd make the hook a single, focused point from the start.</p>
+          <h4>What I learned</h4>
+          <p>A part that looks fine in CAD can still fail in use, as the V-groove did with a rubber band. I now check how a part works with what touches it, not only how it looks.</p>
         </div>
         <div class="figs two">
           <figure>
@@ -195,7 +296,7 @@
           </figure>
           <figure>
             <button class="zoom r43 contain" type="button"><img src="rover2-frame-cad.jpg" alt="SolidWorks model of the rover frame with legs, wheels, and two grooved flywheels." loading="lazy"></button>
-            <figcaption>Frame and wheels in SolidWorks.</figcaption>
+            <figcaption>Frame, wheels, and the two flywheels, in SolidWorks.</figcaption>
           </figure>
           <figure>
             <button class="zoom r43 contain" type="button"><img src="rover2-circuit.jpg" alt="Hand-drawn diagram of a battery, switch, and motor, with a string that pulls the switch off." loading="lazy"></button>
@@ -205,17 +306,20 @@
       </div>
     </article>
 
-    <!-- ---------------- PROJECT 3: BRIDGE ---------------- -->
+    <!-- ---------------- BRIDGE ---------------- -->
     <article class="sheet" id="bridge">
       <div class="sheet-head">
         <h3>A 244 g poplar truss bridge that held 459.8 lbf</h3>
         <dl class="titleblock">
           <div><dt>Team</dt><dd>4 students</dd></div>
           <div><dt>Term</dt><dd>Fall 2025</dd></div>
-          <div><dt>My role</dt><dd>Project Manager</dd></div>
-          <div><dt>Tools</dt><dd>MATLAB, SolidWorks, LaTeX</dd></div>
+          <div><dt>My role</dt><dd>Project Manager, and the woodworking</dd></div>
+          <div><dt>Tools</dt><dd>Woodworking, MATLAB, SolidWorks, LaTeX</dd></div>
         </dl>
       </div>
+
+      <p class="summary">We designed and built a bridge from 3/8 in poplar wood that had to hold at least 400 lbf, and be as light and cheap as possible. It held 459.8 lbf. I was the Project Manager, and I did the woodworking.</p>
+
       <div class="story">
         <div>
           <dl class="readout">
@@ -223,14 +327,21 @@
             <div><dt>Target</dt><dd>400 lbf</dd></div>
             <div><dt>Rank</dt><dd>22 of 54</dd></div>
           </dl>
+          <h4>What I did</h4>
+          <ul>
+            <li><strong>Woodworking.</strong> I did the woodworking for the bridge, including <strong>rabbet joints</strong>. In a rabbet (half-lap) joint you cut away half the thickness of a piece so it overlaps another piece and sits flush with it. Cutting these joints let more members meet at one point and kept the surfaces flat. Our four rabbeted members were AC, AF, BF, and BE.</li>
+            <li><strong>Project management.</strong> I kept the schedule in a Gantt chart, ordered materials through the Makerspace, tracked deadlines, and oversaw the technical report.</li>
+            <li><strong>Analysis, as a team.</strong> We found each member's force with the method of joints, solved in MATLAB, and checked the geometry in SolidWorks. Because the rabbeted members were half as thick where they were cut, we used a different stress formula for them.</li>
+          </ul>
           <h4>The challenge</h4>
-          <p>Build a bridge from 3/8 in poplar that holds at least 400 lbf and scores well on a performance index, which rewards load held per unit of weight and cost. Ours scored 89.6, against a minimum of 50.</p>
+          <p>The bridge had to hold at least 400 lbf and score well on a performance index. The index rewards load held per unit of weight and cost. Ours scored 89.6, against a minimum of 50.</p>
+          <div class="callout"><p><strong>In plain terms:</strong> a truss is a frame made of triangles, which spread a load out so each piece carries only a little of it.</p></div>
           <h4>The design</h4>
-          <p>Two modified K-truss attempts failed at the main beam and at a pin. We switched to a modified King truss because it needs the fewest pins, added two pins inset from the ends to move load off the center, and placed the cross beams above the main beam. The team solved member forces with the method of joints in MATLAB and checked the geometry in SolidWorks.</p>
+          <p>Two modified K-truss attempts failed at the main beam and at a pin. We switched to a modified King truss because it needs the fewest pins, added two pins inset from the ends to move load off the center, and placed the cross beams above the main beam.</p>
           <h4>What went wrong</h4>
-          <p>Our analysis predicted about 600 lbf. On test day the bridge was too tall for the test apparatus, so we trimmed the cross beams to about half their height at the last minute. That cut their cross-section, raised the shear stress, and the bridge failed in the cross beams at 459.8 lbf. The lesson in our report: measure the test fixture before you build.</p>
-          <h4>My role</h4>
-          <p>As Project Manager I kept the schedule in a Gantt chart, ordered materials through the Makerspace, tracked deadlines, and oversaw the technical report.</p>
+          <p>Our analysis predicted about 600 lbf. On test day the bridge was too tall for the test apparatus, so we trimmed the cross beams to about half their height at the last minute. That cut their cross-section, raised the shear stress, and the bridge failed in the cross beams at 459.8 lbf.</p>
+          <h4>What I learned</h4>
+          <p>Measure the test setup before you build. And when a last-minute change touches the part that carries load, redo the math before you test.</p>
         </div>
         <div class="figs">
           <figure>
@@ -244,6 +355,118 @@
           <figure>
             <button class="zoom contain" type="button"><img src="bridge-matlab.jpg" alt="MATLAB plot of the truss with tension members in blue, compression members in red, and reaction forces labeled." loading="lazy"></button>
             <figcaption>MATLAB check of member forces: blue is tension, red is compression.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </article>
+
+    <!-- ---------------- PULL-UP BAR ---------------- -->
+    <article class="sheet" id="pullup">
+      <div class="sheet-head">
+        <h3>Will a pull-up bar hold, and will it last?</h3>
+        <dl class="titleblock">
+          <div><dt>Course</dt><dd>MEMS 1028, Fall 2026</dd></div>
+          <div><dt>Type</dt><dd>Individual final project</dd></div>
+          <div><dt>My part</dt><dd>All of the analysis and the presentation</dd></div>
+          <div><dt>Methods</dt><dd>Statics, stress analysis, Mohr's circle, failure theories, fatigue</dd></div>
+        </dl>
+      </div>
+
+      <p class="summary">A wall-mounted pull-up bar has a 100 kg person hanging from its handle. The question: does it bend permanently, and does it survive being used again and again? The scenario was given. The analysis, and the redesign at the end, were my work.</p>
+
+      <div class="story">
+        <div>
+          <h4>The short answer</h4>
+          <p>The original 32 mm steel bar does not yield under one load, with a safety factor of about 2.5. But with repeated use it is predicted to crack at the fillet where it meets the wall, with a safety factor of about 0.8. A safety factor below 1 means failure is expected. I redesigned it, and the new version passes.</p>
+          <div class="callout"><p><strong>In plain terms:</strong> one pull-up won't hurt it, but thousands of them will, because a tiny crack starts at the sharp inside corner by the wall and grows a little each time.</p></div>
+          <h4>How I worked it out</h4>
+          <ol class="steps">
+            <li><strong>Simplify the problem.</strong> Treat the wall as a rigid fixed support and the bar as an L-shaped beam with a 1000 N load at the handle tip.</li>
+            <li><strong>Find the forces at the wall.</strong> A free-body diagram gives a 1000 N vertical force, a 600 N·m bending moment, and a 300 N·m twisting moment (torque).</li>
+            <li><strong>Find the weakest spot.</strong> Everything peaks where the bar meets the wall, and the fillet that raises stress is there too.</li>
+            <li><strong>Calculate stress at the top of the bar.</strong> Bending gives 186.5 MPa and twisting gives 46.6 MPa of shear.</li>
+            <li><strong>Account for the sharp corner.</strong> The fillet multiplies the stress for fatigue (about 1.7 for bending and 1.4 for twisting, read from design charts).</li>
+            <li><strong>Use Mohr's circle</strong> to find the principal stresses (197.5 and -11.0 MPa) and the maximum shear (104.3 MPa).</li>
+            <li><strong>Check static failure</strong> with two theories, von Mises (2.61) and Tresca (2.54). Both say it won't yield.</li>
+            <li><strong>Check fatigue</strong> using the Goodman (0.82) and Soderberg (0.79) criteria, with the endurance limit lowered for surface finish, size, and reliability. Both say it will fail.</li>
+            <li><strong>Redesign.</strong> A thicker bar and a bigger fillet cut the stress by more than half.</li>
+          </ol>
+          <h4>Original versus redesign</h4>
+          <table class="data">
+            <thead><tr><th scope="col"></th><th scope="col">Original</th><th scope="col">Redesign</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Bar diameter</th><td>32 mm</td><td>40 mm</td></tr>
+              <tr><th scope="row">Shoulder and fillet radius</th><td>40 mm and 3 mm</td><td>50 mm and 6 mm</td></tr>
+              <tr><th scope="row">Static safety factor (von Mises)</th><td>2.61</td><td>5.09</td></tr>
+              <tr><th scope="row">Fatigue, Goodman</th><td>0.82 (fails)</td><td>1.78 (passes)</td></tr>
+              <tr><th scope="row">Fatigue, Soderberg</th><td>0.79 (fails)</td><td>1.72 (passes)</td></tr>
+            </tbody>
+          </table>
+          <p class="muted">Assumptions: AISI 1045 cold-drawn steel (yield 530 MPa, ultimate 625 MPa), a static 1000 N load, bar weight ignored (less than 5 percent of the wall moment), and stress-concentration values estimated from charts. The redesign's values are chart estimates.</p>
+          <h4>What I learned</h4>
+          <p>A design that passes the one-time test can still fail from repeated use, so any part that is loaded over and over needs a fatigue check. Small changes to geometry, like a larger fillet, can matter more than the material.</p>
+        </div>
+        <div class="figs">
+          <figure>
+            <button class="zoom contain" type="button"><img src="pullup-system.png" alt="Diagram of a wall-mounted pull-up bar with a 1000 newton load at the handle, a 600 millimeter bar and a 300 millimeter handle." loading="lazy"></button>
+            <figcaption>The system: a 1000 N load at the end of the handle.</figcaption>
+          </figure>
+          <figure>
+            <button class="zoom contain" type="button"><img src="pullup-free-body.png" alt="Free-body diagram showing the vertical force, bending moment, and torque at the wall." loading="lazy"></button>
+            <figcaption>Free-body diagram: the forces at the wall.</figcaption>
+          </figure>
+          <figure>
+            <button class="zoom contain" type="button"><img src="pullup-mohr-circle.png" alt="Mohr's circle showing principal stresses of 197.5 and negative 11.0 megapascals and a maximum shear of 104.3 megapascals." loading="lazy"></button>
+            <figcaption>Mohr's circle for the critical point.</figcaption>
+          </figure>
+          <figure>
+            <button class="zoom contain" type="button"><img src="pullup-static-failure.png" alt="Plot of the von Mises and Tresca failure limits with the bar's stress state inside both." loading="lazy"></button>
+            <figcaption>Static check: the bar's stress state sits inside both failure limits.</figcaption>
+          </figure>
+          <figure>
+            <button class="zoom contain" type="button"><img src="pullup-fatigue-original.png" alt="Fatigue diagram with the original bar plotted outside the Goodman and Soderberg safe region." loading="lazy"></button>
+            <figcaption>Fatigue check: the original bar is outside the safe region.</figcaption>
+          </figure>
+          <figure>
+            <button class="zoom contain" type="button"><img src="pullup-fatigue-redesign.png" alt="Fatigue diagram with the redesigned bar plotted inside the Goodman and Soderberg safe region." loading="lazy"></button>
+            <figcaption>The redesign is inside the safe region.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </article>
+
+    <!-- ---------------- FLUID MECHANICS ---------------- -->
+    <article class="sheet" id="fluids">
+      <div class="sheet-head">
+        <h3>Fluid flow between two cylinders: my math versus a simulation</h3>
+        <dl class="titleblock">
+          <div><dt>Course</dt><dd>Fluid mechanics</dd></div>
+          <div><dt>My part</dt><dd>Derivations and MATLAB comparison plots</dd></div>
+          <div><dt>Methods</dt><dd>Navier-Stokes equations, boundary conditions, shear stress</dd></div>
+          <div><dt>Tools</dt><dd>MATLAB, ANSYS results</dd></div>
+        </dl>
+      </div>
+
+      <p class="summary">Picture a rod inside a pipe, with fluid in the gap. I worked out exact formulas for how fast the fluid moves at every distance from the center, for four situations, and then checked them against an ANSYS computer simulation.</p>
+
+      <div class="story">
+        <div>
+          <h4>What I did</h4>
+          <ul>
+            <li><strong>Derived the velocity profiles by hand.</strong> I started from the Navier-Stokes equations in cylindrical coordinates, crossed out the terms that are zero for steady, symmetric flow, integrated, and applied the boundary conditions at the inner (1 m) and outer (3 m) walls.</li>
+            <li><strong>Four cases:</strong> (a) the inner cylinder spinning at 1 rad/s, (b) the inner cylinder sliding along its axis at 0.5 m/s, (c) fluid pushed along the gap by a pressure difference, and (d) all three at once.</li>
+            <li><strong>Computed the shear stress</strong> on the inner wall: 3.756 Pa in the axial direction and -2.25 Pa in the swirl direction.</li>
+            <li><strong>Wrote a MATLAB script</strong> that plots my formulas against the ANSYS results for six velocity profiles. The ANSYS data was provided by the course.</li>
+          </ul>
+          <h4>What the comparison showed</h4>
+          <p>The two simple cases (a and b) matched the simulation almost exactly. In the pressure-driven case and the combined case, the simulation's peak speed was a bit lower than my formula's. In the combined case, the simulation also showed some flow toward and away from the center wall, where my formula assumes there is none.</p>
+          <h4>What I learned</h4>
+          <p>Hand solutions assume an ideal flow, and a simulation includes more of the real behavior, so comparing the two is a good way to find out which assumptions matter. When the two disagree, I'd check the simulation's boundary conditions and mesh first.</p>
+        </div>
+        <div class="figs">
+          <figure>
+            <button class="zoom contain" type="button"><img src="fluid-velocity-profiles.png" alt="Six stacked plots of velocity against radius, comparing the analytical solution in green with the ANSYS result in red dashes." loading="lazy"></button>
+            <figcaption>My analytical solutions (green) against ANSYS (red dashed), for the six velocity profiles.</figcaption>
           </figure>
         </div>
       </div>
