@@ -1,3 +1,5 @@
+> **Note about this version:** every file sits in one flat folder (no `css`, `js`, or `assets` folders). Wherever the instructions below mention `assets/img/` or `css/style.css`, just use the file name on its own, for example `style.css` or `rover-cad-assembly.jpg`.
+
 # Khylee's portfolio website: how to publish and edit it
 
 This is a plain website: one page (`index.html`), one style file, one tiny script, and your images. There is nothing to install and no coding tools required. You can do everything in your web browser.
